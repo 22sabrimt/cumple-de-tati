@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Invitación a mi Cumpleaños</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fceabb, #f8b500);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #333;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      padding: 30px 40px;
+      max-width: 400px;
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 10px;
+      color: #d35400;
+    }
+    p {
+      font-size: 18px;
+      margin: 8px 0;
+    }
+    .button-rsvp {
+      margin-top: 20px;
+      background-color: #d35400;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .button-rsvp:hover {
+      background-color: #e67e22;
+    }
+    #rsvp-response {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #27ae60;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>¡Estás invitado a mi cumpleaños!</h1>
+    <p>🗓️ <strong>Fecha:</strong> 13 de diciembre</p>
+    <p>📍 <strong>Lugar:</strong> City Bell</p>
+    <p>Será un día muy especial y me encantaría que vengas a celebrar conmigo.</p>
+    <button class="button-rsvp" id="rsvp-button">Confirmar asistencia</button>
+    <p id="rsvp-response">¡Gracias por confirmar! Nos vemos pronto 😊</p>
+  </div>
+
+  <script>
+    const button = document.getElementById('rsvp-button');
+    const response = document.getElementById('rsvp-response');
+
+    button.addEventListener('click', () => {
+      response.style.display = 'block';
+      button.disabled = true;
+      button.textContent = 'Confirmado';
+    });
+  </script>
+
+</body>
+</html>
